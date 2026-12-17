@@ -71,23 +71,23 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-    <IncludePath>$(SolutionDir)third_party\freeglut\include;$(IncludePath)</IncludePath>
-    <LibraryPath>$(SolutionDir)third_party\freeglut\lib\x86;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(MSBuildProjectDirectory)\..\..\third_party\freeglut\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(MSBuildProjectDirectory)\..\..\third_party\freeglut\lib\x86;$(LibraryPath)</LibraryPath>
     <TargetName>raytracer</TargetName>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-    <IncludePath>$(SolutionDir)third_party\freeglut\include;$(IncludePath)</IncludePath>
-    <LibraryPath>$(SolutionDir)third_party\freeglut\lib\x86;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(MSBuildProjectDirectory)\..\..\third_party\freeglut\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(MSBuildProjectDirectory)\..\..\third_party\freeglut\lib\x86;$(LibraryPath)</LibraryPath>
     <TargetName>raytracer</TargetName>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-    <IncludePath>$(SolutionDir)third_party\freeglut\include;$(IncludePath)</IncludePath>
-    <LibraryPath>$(SolutionDir)third_party\freeglut\lib\x64;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(MSBuildProjectDirectory)\..\..\third_party\freeglut\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(MSBuildProjectDirectory)\..\..\third_party\freeglut\lib\x64;$(LibraryPath)</LibraryPath>
     <TargetName>raytracer</TargetName>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-    <IncludePath>$(SolutionDir)third_party\freeglut\include;$(IncludePath)</IncludePath>
-    <LibraryPath>$(SolutionDir)third_party\freeglut\lib\x64;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(MSBuildProjectDirectory)\..\..\third_party\freeglut\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(MSBuildProjectDirectory)\..\..\third_party\freeglut\lib\x64;$(LibraryPath)</LibraryPath>
     <TargetName>raytracer</TargetName>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">

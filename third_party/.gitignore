@@ -1,0 +1,5 @@
+# Keep the prebuilt dependency libraries despite repository-wide ignores.
+!freeglut/lib/x64/
+!freeglut/lib/x64/*.lib
+!freeglut/lib/x86/
+!freeglut/lib/x86/*.lib
