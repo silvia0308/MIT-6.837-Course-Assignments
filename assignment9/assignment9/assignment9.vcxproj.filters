@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\ray_tracer\boundingbox.C"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\camera.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\glCanvas.C"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\grid.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\group.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\image.C"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\light.C"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\sampler.cpp"><Filter>Source Files</Filter></ClCompile>
+<ClCompile Include="..\ray_tracer\filter.cpp"><Filter>Source Files</Filter></ClCompile>
+<ClCompile Include="..\ray_tracer\film.C"><Filter>Source Files</Filter></ClCompile>
+<ClCompile Include="..\ray_tracer\main.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\material.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\matrix.C"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\object3d.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\perlin_noise.C"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\raytracing_stats.C"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\plane.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\rayTree.C"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\ray_tracer.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\scene_parser.C"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\sphere.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\transform.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ray_tracer\triangle.cpp"><Filter>Source Files</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\ray_tracer\boundingbox.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\camera.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\glCanvas.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\grid.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\group.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\hit.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\sampler.h"><Filter>Header Files</Filter></ClInclude>
+<ClInclude Include="..\ray_tracer\filter.h"><Filter>Header Files</Filter></ClInclude>
+<ClInclude Include="..\ray_tracer\film.h"><Filter>Header Files</Filter></ClInclude>
+<ClInclude Include="..\ray_tracer\sample.h"><Filter>Header Files</Filter></ClInclude>
+<ClInclude Include="..\ray_tracer\image.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\light.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\material.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\matrix.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\object3d.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\object3dvector.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\perlin_noise.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\raytracing_stats.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\plane.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\ray.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\rayTree.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\ray_tracer.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\scene_parser.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\sphere.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\transform.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\triangle.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\ray_tracer\vectors.h"><Filter>Header Files</Filter></ClInclude>
+  </ItemGroup>
+</Project>
