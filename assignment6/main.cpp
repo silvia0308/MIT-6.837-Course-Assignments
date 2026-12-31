@@ -60,11 +60,14 @@ void renderScene()
     Image* normal_image =
         normal_file != nullptr ? new Image(width, height) : nullptr;
 
+    // Keep pixels square for rectangular outputs, as in GLCanvas::keyboard.
+    // The shorter image dimension crops the camera's square image plane.
+    const float imageExtent = static_cast<float>(width > height ? width : height);
     for (int y = 0; y < height; ++y) {
         for (int x = 0; x < width; ++x) {
             Vec2f point(
-                (static_cast<float>(x) + 0.5f) / width,
-                (static_cast<float>(y) + 0.5f) / height);
+                (static_cast<float>(x) + 0.5f - width * 0.5f) / imageExtent + 0.5f,
+                (static_cast<float>(y) + 0.5f - height * 0.5f) / imageExtent + 0.5f);
 
             Ray ray = camera->generateRay(point);
             Hit hit(FLT_MAX, nullptr, Vec3f(0.0f, 0.0f, 0.0f));

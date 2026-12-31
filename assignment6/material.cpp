@@ -197,3 +197,16 @@ float Marble::blendWeight(const Vec3f& point) const {
     Vec3f p = texturePoint(point);
     return 1.0f - clampUnit(0.5f * (1.0f + sinf(frequency*p.x() + amplitude*noiseSum(p))));
 }
+
+Wood::Wood(Matrix* m, Material* first, Material* second, int count,
+           float f, float a)
+    : Noise(m, first, second, count), frequency(f), amplitude(a) {}
+
+float Wood::blendWeight(const Vec3f& point) const {
+    Vec3f p = texturePoint(point);
+    // Concentric growth rings around the texture-space Y axis. With zero
+    // octaves the rings are regular; noise perturbs them for natural grain.
+    float radius = sqrtf(p.x()*p.x() + p.z()*p.z());
+    float phase = frequency*radius + amplitude*noiseSum(p);
+    return 1.0f - clampUnit(0.5f * (1.0f + sinf(phase)));
+}

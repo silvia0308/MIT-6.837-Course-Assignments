@@ -236,8 +236,7 @@ void SceneParser::parseMaterials() {
     } else if (!strcmp(token, "Marble")) {
       materials[count] = parseMarble(count);
     } else if (!strcmp(token, "Wood")) {
-      fprintf(stderr, "Wood is an extra-credit material and is not implemented.\n");
-      exit(1);
+      materials[count] = parseWood(count);
     } else {
       printf ("Unknown token in parseMaterial: '%s'\n", token); 
       exit(0);
@@ -358,6 +357,35 @@ Material *SceneParser::parseMarble(int count) {
   float amplitude = readFloat();
   getToken(token); assert (!strcmp(token, "}"));
   return new Marble(matrix,materials[m1],materials[m2],octaves,frequency,amplitude);
+}
+
+Material *SceneParser::parseWood(int count) {
+  char token[MAX_PARSER_TOKEN_LENGTH];
+  getToken(token); assert (!strcmp(token, "{"));
+  Matrix *matrix = NULL;
+  getToken(token);
+  if (!strcmp(token, "Transform")) {
+    matrix = new Matrix();
+    matrix->SetToIdentity();
+    getToken(token); assert (!strcmp(token, "{"));
+    parseMatrixHelper(*matrix,token);
+    assert (!strcmp(token, "}"));
+    getToken(token);
+  }
+  assert (!strcmp(token, "materialIndex"));
+  int m1 = readInt();
+  assert (m1 >= 0 && m1 < count);
+  getToken(token); assert (!strcmp(token, "materialIndex"));
+  int m2 = readInt();
+  assert (m2 >= 0 && m2 < count);
+  getToken(token); assert (!strcmp(token, "octaves"));
+  int octaves = readInt();
+  getToken(token); assert (!strcmp(token, "frequency"));
+  float frequency = readFloat();
+  getToken(token); assert (!strcmp(token, "amplitude"));
+  float amplitude = readFloat();
+  getToken(token); assert (!strcmp(token, "}"));
+  return new Wood(matrix,materials[m1],materials[m2],octaves,frequency,amplitude);
 }
 
 

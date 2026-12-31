@@ -61,6 +61,7 @@ private:
   Material* parseCheckerboard(int count);
   Material* parseNoise(int count);
   Material* parseMarble(int count);
+  Material* parseWood(int count);
 
   Object3D* parseObject(char token[MAX_PARSER_TOKEN_LENGTH]);
   Group* parseGroup();

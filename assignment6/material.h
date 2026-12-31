@@ -100,4 +100,14 @@ protected:
     float amplitude;
 };
 
+class Wood : public Noise {
+public:
+    Wood(Matrix* m, Material* first, Material* second, int octaves,
+         float frequency, float amplitude);
+protected:
+    float blendWeight(const Vec3f& point) const override;
+    float frequency;
+    float amplitude;
+};
+
 #endif
